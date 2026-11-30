@@ -54,6 +54,8 @@ msgstr ""
 
 #: theme/globals.py:15
 msgid "Brussels-Capital Region"
+msgstr ""
+
 #: theme/templates/account/api_keys.html:5
 #: theme/templates/account/api_keys.html:16
 #: theme/templates/admin/includes/header_links.html:41
