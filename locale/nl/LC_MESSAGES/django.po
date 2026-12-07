@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 11:44+0100\n"
+"POT-Creation-Date: 2026-12-07 15:13+0100\n"
 "PO-Revision-Date: 2026-12-07 13:59+0000\n"
 "Last-Translator: Christophe Vermeulen <Christophe.Vermeulen@ibpt.be>\n"
 "Language: nl\n"
@@ -439,8 +439,8 @@ msgid ""
 "We have noticed that the user account %(new_user_name)s (%(new_user_email)s) "
 "has been created on SERIMA and it may be part of your organization."
 msgstr ""
-"We hebben vastgesteld dat op SERIMA de gebruikersaccount %(new_user_name)s (%"
-"(new_user_email)s) is aangemaakt, die mogelijk deel uitmaakt van uw "
+"We hebben vastgesteld dat op SERIMA de gebruikersaccount %(new_user_name)s "
+"(%(new_user_email)s) is aangemaakt, die mogelijk deel uitmaakt van uw "
 "organisatie."
 
 #: theme/templates/emails/suggestion_link_user_account.html:19
@@ -648,7 +648,8 @@ msgstr ""
 #: theme/templates/home/cookies_policy.html:72
 #: theme/templates/home/cookies_policy.html:75
 msgid "Term defined in Article 1 of SERIMA's Terms of Use."
-msgstr "Begrip gedefinieerd in artikel 1 van de Gebruiksvoorwaarden van SERIMA."
+msgstr ""
+"Begrip gedefinieerd in artikel 1 van de Gebruiksvoorwaarden van SERIMA."
 
 #: theme/templates/home/index.html:10
 #: theme/templates/unfold/helpers/welcomemsg.html:12
@@ -730,22 +731,22 @@ msgid "The contact details of the Regulators are as follows:"
 msgstr "Dit zijn de contactgegevens van de Regulatoren:"
 
 #: theme/templates/home/privacy_policy.html:55
-msgid "ILR: 17, rue du Fossé, L-1536 Luxembourg; Tel.: (+352) 28 228 228"
-msgstr "ILR: 17, rue du Fossé, L-1536 Luxembourg; Tel.: (+352) 28 228 228"
+msgid ""
+"BIPT: Boulevard du Roi Albert II, 32 bte 10, 1000 Bruxelles; Tel.: (+32) 02 "
+"226 8888"
+msgstr ""
 
 #: theme/templates/home/privacy_policy.html:60
-msgid "CSSF: 283 Rte d'Arlon, 2991 Belair Luxembourg; Tel.: (+352) 26 25 11"
-msgstr "CSSF: 283 Rte d'Arlon, 2991 Belair Luxembourg; Tel.: (+352) 26 25 11"
+msgid "NCCN: Rue Ducale 53, 1000 Bruxelles; Tel.: (+32) 02 506 47 11"
+msgstr ""
 
 #: theme/templates/home/privacy_policy.html:65
-msgid ""
-"HCPN: 46 Rue du Chateau, 6961 Senningen Niederanven; Tel.: (+352) 24 78 89 00"
+msgid "CCB: Rue de la Loi 18, 1000 Bruxelles; Tel.: (+32) 02 501 05 60"
 msgstr ""
-"HCPN: 46 Rue du Chateau, 6961 Senningen Niederanven; Tel.: (+352) 24 78 89 00"
 
 #: theme/templates/home/privacy_policy.html:70
-msgid "CNPD: 15, Boulevard du Jazz, L-4370 Belvaux; Tel.: (+352) 26 10 60 -1"
-msgstr "CNPD: 15, Boulevard du Jazz, L-4370 Belvaux; Tel.: (+352) 26 10 60 -1"
+msgid "APD: Rue de la Presse 35, 1000 Bruxelles; Tel.: (+32) 02 274 48 00"
+msgstr ""
 
 #: theme/templates/home/privacy_policy.html:78
 msgid "Processing of personal data and categories of processed data"
@@ -884,37 +885,37 @@ msgstr ""
 "Regulatoren, in overeenstemming met de Gebruiksvoorwaarden."
 
 #: theme/templates/home/privacy_policy.html:171
+#| msgid ""
+#| "In the context of processing related to the SERIMA platform, the National "
+#| "Cybersecurity Competence Centre (NC3 - 122 rue Adolphe Fischer, L-1521 "
+#| "Luxembourg), which is part of the Luxembourg House of Cybersecurity "
+#| "(LHC), acts as a Processor on behalf of the Regulators."
 msgid ""
-"In the context of processing related to the SERIMA platform, the National "
-"Cybersecurity Competence Centre (NC3 - 122 rue Adolphe Fischer, L-1521 "
-"Luxembourg), which is part of the Luxembourg House of Cybersecurity (LHC), "
-"acts as a Processor on behalf of the Regulators."
+"In the context of processing related to the SERIMA platform, the Belgian "
+"Institute for Postal Services and Telecommunications (BIPT), acts as a "
+"Processor on behalf of the Regulators."
 msgstr ""
-"Wat de gegevensverwerking in verband met het SERIMA-platform betreft, treedt "
-"het National Cybersecurity Competence Centre (NC3 – 122 rue Adolphe Fischer, "
-"L-1521 Luxembourg), dat deel uitmaakt van het Luxembourg House of "
-"Cybersecurity (LHC), op als Verwerkingsverantwoordelijke namens de "
-"Regulatoren."
 
-#: theme/templates/home/privacy_policy.html:178
+#: theme/templates/home/privacy_policy.html:177
+#| msgid ""
+#| "The categories of Personal data mentioned in point 3 above are accessible "
+#| "to designated agents within the NC3 responsible for the proper "
+#| "functioning and maintenance of the SERIMA platform, in particular in the "
+#| "context of technical support to Users and to the extent that such access "
+#| "is necessary to provide this support."
 msgid ""
 "The categories of Personal data mentioned in point 3 above are accessible to "
-"designated agents within the NC3 responsible for the proper functioning and "
+"designated agents within the BIPT responsible for the proper functioning and "
 "maintenance of the SERIMA platform, in particular in the context of "
 "technical support to Users and to the extent that such access is necessary "
 "to provide this support."
 msgstr ""
-"De hierboven bij punt 3 vermelde categorieën Persoonsgegevens zijn "
-"toegankelijk voor NC3-medewerkers die verantwoordelijk zijn voor de goede "
-"werking en het onderhoud van het SERIMA-platform, met name voor technische "
-"ondersteuning aan Gebruikers en voor zover de toegang noodzakelijk is om de "
-"ondersteuning te verlenen."
 
-#: theme/templates/home/privacy_policy.html:188
+#: theme/templates/home/privacy_policy.html:187
 msgid "Operator's representations and warranties"
 msgstr "Verklaringen en waarborgen van de Operator"
 
-#: theme/templates/home/privacy_policy.html:191
+#: theme/templates/home/privacy_policy.html:190
 msgid ""
 "By providing Personal data under its sole responsibility, the Operator "
 "declares and warrants that it has obtained and will obtain all legally "
@@ -927,11 +928,11 @@ msgstr ""
 "van alle personen betrokken bij het gebruik, de verwerking en de overdracht "
 "van Persoonsgegevens."
 
-#: theme/templates/home/privacy_policy.html:200
+#: theme/templates/home/privacy_policy.html:199
 msgid "Technical and organisational measures"
 msgstr "Technische en organisatorische maatregelen"
 
-#: theme/templates/home/privacy_policy.html:203
+#: theme/templates/home/privacy_policy.html:202
 msgid ""
 "Technical and organisational measures are in place to ensure a high level of "
 "data security on SERIMA. These security measures are tested and updated "
@@ -941,11 +942,11 @@ msgstr ""
 "gegevensbeveiliging op SERIMA te verzekeren. De beveiligingsmaatregelen in "
 "kwestie worden regelmatig getest en bijgewerkt."
 
-#: theme/templates/home/privacy_policy.html:211
+#: theme/templates/home/privacy_policy.html:210
 msgid "Retention period"
 msgstr "Bewaarperiode"
 
-#: theme/templates/home/privacy_policy.html:214
+#: theme/templates/home/privacy_policy.html:213
 msgid ""
 "The Personal data required to create an account on SERIMA is retained for "
 "the entire duration of the account's existence. It is permanently deleted "
@@ -955,7 +956,7 @@ msgstr ""
 "bewaard zolang als de account bestaat. Wanneer de account wordt verwijderd, "
 "worden ook de Persoonsgegevens definitief verwijderd."
 
-#: theme/templates/home/privacy_policy.html:220
+#: theme/templates/home/privacy_policy.html:219
 msgid ""
 "Data related to log files as described in point 5 above may not be retained "
 "for more than two years. However, this period may be extended when necessary "
@@ -966,25 +967,27 @@ msgstr ""
 "worden verlengd wanneer dat nodig is om een rechtsvordering vast te stellen, "
 "uit te oefenen of te onderbouwen."
 
-#: theme/templates/home/privacy_policy.html:227
+#: theme/templates/home/privacy_policy.html:226
+#| msgid ""
+#| "Notifications sent to Regulators via SERIMA are subject to an "
+#| "administrative retention period of ten years. At the end of this ten-year "
+#| "period, notifications may be retained beyond this period for archiving "
+#| "purposes in the public interest, following the retention rules determined "
+#| "by the Regulators in accordance with the Law of 17 August 2018 on "
+#| "archiving."
 msgid ""
 "Notifications sent to Regulators via SERIMA are subject to an administrative "
 "retention period of ten years. At the end of this ten-year period, "
 "notifications may be retained beyond this period for archiving purposes in "
 "the public interest, following the retention rules determined by the "
-"Regulators in accordance with the Law of 17 August 2018 on archiving."
+"Regulators in accordance with the Law of 25 June 1955 on archiving."
 msgstr ""
-"Voor meldingen verstuurd aan Regulatoren via SERIMA geldt een "
-"administratieve bewaartermijn van tien jaar. Na afloop van die termijn "
-"kunnen meldingen langer worden bewaard voor archivering in het algemeen "
-"belang, in overeenstemming met de Luxemburgse Loi du 17 août 2018 sur "
-"l’archivage (wet van 17 augustus 2018 betreffende archivering)."
 
-#: theme/templates/home/privacy_policy.html:237
+#: theme/templates/home/privacy_policy.html:236
 msgid "Rights of data subjects"
 msgstr "Rechten van betrokkenen"
 
-#: theme/templates/home/privacy_policy.html:240
+#: theme/templates/home/privacy_policy.html:239
 msgid ""
 "Data subjects may access data concerning them and obtain a copy thereof "
 "(Article 15 of the GDPR), obtain the rectification of inaccurate or "
@@ -1003,67 +1006,74 @@ msgstr ""
 "(artikel 21). Betrokkenen kunnen die rechten uitoefenen door contact op te "
 "nemen met de functionaris voor gegevensbescherming van de bevoegde Regulator."
 
-#: theme/templates/home/privacy_policy.html:250
+#: theme/templates/home/privacy_policy.html:249
+#| msgid ""
+#| "With regard to the ILR, data subjects may exercise their rights by "
+#| "contacting the ILR's data protection officer: <a href=\"https://"
+#| "www.ilr.lu/informations-legales/protection-des-donnees/\" "
+#| "target=\"_blank\" rel=\"noopener noreferrer\">https://www.ilr.lu/"
+#| "informations-legales/protection-des-donnees/</a>."
 msgid ""
-"With regard to the ILR, data subjects may exercise their rights by "
-"contacting the ILR's data protection officer: <a href=\"https://www.ilr.lu/"
-"informations-legales/protection-des-donnees/\" target=\"_blank\" "
-"rel=\"noopener noreferrer\">https://www.ilr.lu/informations-legales/"
-"protection-des-donnees/</a>."
+"With regard to the BIPT, data subjects may exercise their rights by "
+"contacting the BIPT's data protection officer: <a href=\"https://www.bipt.be/"
+"consumers/bipt/protection-of-privacy\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">https://www.bipt.be/consumers/bipt/protection-of-privacy</a>."
 msgstr ""
-"Met betrekking tot het ILR kunnen betrokkenen hun rechten uitoefenen door "
-"contact op te nemen met de functionaris voor gegevensbescherming van het "
-"ILR: <a href=\"https://www.ilr.lu/informations-legales/protection-des-"
-"donnees/\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.ilr.lu/"
-"informations-legales/protection-des-donnees/</a>."
 
-#: theme/templates/home/privacy_policy.html:259
+#: theme/templates/home/privacy_policy.html:258
+#| msgid ""
+#| "With regard to the ILR, data subjects may exercise their rights by "
+#| "contacting the ILR's data protection officer: <a href=\"https://"
+#| "www.ilr.lu/informations-legales/protection-des-donnees/\" "
+#| "target=\"_blank\" rel=\"noopener noreferrer\">https://www.ilr.lu/"
+#| "informations-legales/protection-des-donnees/</a>."
 msgid ""
-"With regard to the CSSF, data subjects may exercise their rights by "
-"contacting the CSSF's data protection officer: <a "
-"href=\"mailto:dpo@cssf.lu\">dpo@cssf.lu</a>."
+"With regard to the NCCN, data subjects may exercise their rights by "
+"contacting the NCCN's data protection officer: <a href=\"https://"
+"crisiscenter.be/en/privacy-statement\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">https://crisiscenter.be/en/privacy-statement</a>.."
 msgstr ""
-"Met betrekking tot het CSSF kunnen betrokkenen hun rechten uitoefenen door "
-"contact op te nemen met de functionaris voor gegevensbescherming van het "
-"CSSF: <a href=\"mailto:dpo@cssf.lu\">dpo@cssf.lu</a>."
 
-#: theme/templates/home/privacy_policy.html:265
+#: theme/templates/home/privacy_policy.html:266
+#| msgid ""
+#| "With regard to the CNPD, data subjects may exercise their rights by "
+#| "contacting the CNPD's data protection officer: <a "
+#| "href=\"mailto:dpo@cnpd.lu\">dpo@cnpd.lu</a>."
 msgid ""
-"With regard to the HCPN, data subjects may exercise their rights by "
-"contacting the HCPN's data protection officer: <a "
-"href=\"mailto:info@cgpd.etat.lu\">info@cgpd.etat.lu</a>."
+"With regard to the CCB, data subjects may exercise their rights by "
+"contacting the CCB's data protection officer via the <a href=\"https://"
+"ccb.belgium.be/personal-data\">CCB Belgium Privacy Policy.</a>."
 msgstr ""
-"Met betrekking tot het HCPN kunnen betrokkenen hun rechten uitoefenen door "
-"contact op te nemen met de functionaris voor gegevensbescherming van het "
-"HCPN: <a href=\"mailto:info@cgpd.etat.lu\">info@cgpd.etat.lu</a>."
 
-#: theme/templates/home/privacy_policy.html:271
+#: theme/templates/home/privacy_policy.html:272
+#| msgid ""
+#| "With regard to the CNPD, data subjects may exercise their rights by "
+#| "contacting the CNPD's data protection officer: <a "
+#| "href=\"mailto:dpo@cnpd.lu\">dpo@cnpd.lu</a>."
 msgid ""
-"With regard to the CNPD, data subjects may exercise their rights by "
-"contacting the CNPD's data protection officer: <a "
-"href=\"mailto:dpo@cnpd.lu\">dpo@cnpd.lu</a>."
+"With regard to the APD, data subjects may exercise their rights by "
+"contacting the APD's data protection officer: <a href=\"mailto:dpo@apd-"
+"gba.be\">dpo@apd-gba.be</a>."
 msgstr ""
-"Met betrekking tot het CNPD kunnen betrokkenen hun rechten uitoefenen door "
-"contact op te nemen met de functionaris voor gegevensbescherming van het "
-"CNPD: <a href=\"mailto:dpo@cnpd.lu\">dpo@cnpd.lu</a>."
 
-#: theme/templates/home/privacy_policy.html:279
+#: theme/templates/home/privacy_policy.html:280
 msgid "Complaints"
 msgstr "Klachten"
 
-#: theme/templates/home/privacy_policy.html:282
+#: theme/templates/home/privacy_policy.html:283
+#| msgid ""
+#| "Individuals who believe that the processing of data via SERIMA "
+#| "constitutes a violation of the GDPR may lodge a complaint with the CNPD "
+#| "using the <a href=\"https://cnpd.public.lu/fr/particuliers/faire-valoir/"
+#| "formulaire-plainte.html\" target=\"_blank\" rel=\"noopener "
+#| "noreferrer\">form available on its website</a>."
 msgid ""
 "Individuals who believe that the processing of data via SERIMA constitutes a "
-"violation of the GDPR may lodge a complaint with the CNPD using the <a "
-"href=\"https://cnpd.public.lu/fr/particuliers/faire-valoir/formulaire-"
-"plainte.html\" target=\"_blank\" rel=\"noopener noreferrer\">form available "
-"on its website</a>."
+"violation of the GDPR may lodge a complaint with the APD using the <a "
+"href=\"https://www.autoriteprotectiondonnees.be/citoyen/agir/introduire-une-"
+"plainte\" target=\"_blank\" rel=\"noopener noreferrer\">APD Complaint "
+"Submission Portal</a>."
 msgstr ""
-"Personen die van mening zijn dat de verwerking van gegevens via SERIMA een "
-"schending van de AVG vormt, kunnen een klacht indienen bij de CNPD met "
-"behulp van het <a href=\"https://cnpd.public.lu/fr/particuliers/faire-valoir/"
-"formulaire-plainte.html\" target=\"_blank\" rel=\"noopener noreferrer\">"
-"formulier dat beschikbaar is op de website</a>."
 
 #: theme/templates/home/sitemap.html:7
 msgid "Sitemap"
@@ -2419,7 +2429,6 @@ msgid "To assign"
 msgstr ""
 
 #: theme/templates/incidents/incidents_base.html:334
-#| msgid "Not filled"
 msgid "Not assigned"
 msgstr ""
 
@@ -2580,7 +2589,6 @@ msgid "No entries"
 msgstr "Geen registraties"
 
 #: theme/templates/modals/assign_incident.html:5
-#| msgid "Notify an incident"
 msgid "Assign incident"
 msgstr ""
 
@@ -2589,7 +2597,6 @@ msgid "Declared legal entity:"
 msgstr ""
 
 #: theme/templates/modals/assign_incident.html:22
-#| msgid "Operator Name"
 msgid "Operator"
 msgstr ""
 
@@ -2607,7 +2614,6 @@ msgid "Other operators"
 msgstr ""
 
 #: theme/templates/modals/assign_incident.html:33
-#| msgid "Select company"
 msgid "Select an operator"
 msgstr ""
 
@@ -2620,7 +2626,6 @@ msgid "The operators of the user who notified the incident are listed first."
 msgstr ""
 
 #: theme/templates/modals/assign_incident.html:40
-#| msgid "Status of the incident"
 msgid "The user who notified the incident"
 msgstr ""
 
@@ -3013,11 +3018,6 @@ msgstr ""
 msgid "You have no API keys."
 msgstr ""
 
-#: theme/templates/parts/footer.html:12
-#: theme/templates/parts/footer_admin.html:10
-msgid "A platform developed by"
-msgstr "Een platform ontwikkeld door"
-
 #: theme/templates/parts/footer.html:36
 #: theme/templates/parts/footer_admin.html:28
 #: theme/templates/parts/footer_admin.html:30
@@ -3038,6 +3038,10 @@ msgstr "Cookiebeleid"
 #: theme/templates/parts/footer_admin.html:43
 msgid "Accessibility statement"
 msgstr "Toegankelijkheidsverklaring"
+
+#: theme/templates/parts/footer_admin.html:10
+msgid "A platform developed by"
+msgstr "Een platform ontwikkeld door"
 
 #: theme/templates/parts/header.html:9
 #: theme/templates/registration/base.html:20
