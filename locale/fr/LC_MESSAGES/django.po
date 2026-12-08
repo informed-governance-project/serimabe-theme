@@ -166,7 +166,7 @@ msgid "These elements were imported successfully"
 msgstr "Ces éléments ont été importés avec succès"
 
 #: theme/templates/admin/import_export_extensions/includes/job_status.html:7
-#: theme/templates/incidents/incidents_base.html:136
+#: theme/templates/incidents/incidents_base.html:149
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:16
 #: theme/templates/modals/report_versions.html:30
 #: theme/templates/modals/so_dashboard_hide_columns.html:16
@@ -190,13 +190,14 @@ msgstr "Attention"
 
 #: theme/templates/admin/includes/account_actions_confirm.html:20
 #: theme/templates/incidents/declaration.html:280
+#: theme/templates/modals/assign_incident.html:63
 #: theme/templates/modals/create_api_key.html:74
 #: theme/templates/modals/create_report_project.html:94
 #: theme/templates/modals/delete_incident.html:26
 #: theme/templates/modals/delete_report_project.html:24
 #: theme/templates/modals/delete_report_recommendation.html:22
 #: theme/templates/modals/delete_so_declaration.html:24
-#: theme/templates/modals/export_incidents.html:78
+#: theme/templates/modals/export_incidents.html:51
 #: theme/templates/modals/export_security_objectives.html:37
 #: theme/templates/modals/revoke_api_key.html:28
 #: theme/templates/reporting/add_recommendations.html:34
@@ -236,9 +237,10 @@ msgstr "Remplacé par"
 
 #: theme/templates/admin/includes/email_placeholders_help.html:43
 #: theme/templates/incidents/declaration.html:282
-#: theme/templates/incidents/incidents_base.html:668
+#: theme/templates/incidents/incidents_base.html:715
 #: theme/templates/modals/accept_terms.html:37
 #: theme/templates/modals/access_log_base.html:22
+#: theme/templates/modals/assign_incident.html:10
 #: theme/templates/modals/contacts_incident.html:12
 #: theme/templates/modals/copy_so_declaration.html:16
 #: theme/templates/modals/create_api_key.html:15
@@ -248,7 +250,7 @@ msgstr "Remplacé par"
 #: theme/templates/modals/delete_report_project.html:12
 #: theme/templates/modals/delete_report_recommendation.html:12
 #: theme/templates/modals/delete_so_declaration.html:12
-#: theme/templates/modals/export_incidents.html:20
+#: theme/templates/modals/export_incidents.html:22
 #: theme/templates/modals/export_security_objectives.html:17
 #: theme/templates/modals/import_so_declaration.html:16
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:11
@@ -272,7 +274,7 @@ msgstr "Remplacé par"
 #: theme/templates/parts/messages.html:17
 #: theme/templates/reporting/add_recommendations.html:65
 #: theme/templates/reporting/dashboard.html:327
-#: theme/templates/reporting/project_dashboard.html:359
+#: theme/templates/reporting/project_dashboard.html:360
 #: theme/templates/security_objectives/declaration.html:204
 #: theme/templates/security_objectives/declaration.html:630
 #: theme/templates/security_objectives/so_dashboard_base.html:436
@@ -311,7 +313,8 @@ msgstr "Variables Paramètres Django"
 #: theme/templates/admin/settings_list.html:19
 #: theme/templates/cookiebanner/bootstrap5.html:53
 #: theme/templates/home/contact.html:32
-#: theme/templates/incidents/contact_form.html:8
+#: theme/templates/incidents/contact_form.html:13
+#: theme/templates/incidents/contact_form.html:35
 #: theme/templates/modals/reporting_dashboard_hide_columns.html:19
 #: theme/templates/modals/so_contacts.html:18
 #: theme/templates/parts/api_keys_table.html:13
@@ -512,16 +515,16 @@ msgid "Contact form"
 msgstr "Formulaire de contact"
 
 #: theme/templates/home/contact.html:35
-#: theme/templates/incidents/contact_form.html:21
-#: theme/templates/incidents/contact_form.html:54
+#: theme/templates/incidents/contact_form.html:49
+#: theme/templates/incidents/contact_form.html:82
 #: theme/templates/modals/so_contacts.html:22
 #: theme/templates/registration/signup.html:31
 msgid "First name"
 msgstr "Prénom"
 
 #: theme/templates/home/contact.html:40
-#: theme/templates/incidents/contact_form.html:29
-#: theme/templates/incidents/contact_form.html:62
+#: theme/templates/incidents/contact_form.html:57
+#: theme/templates/incidents/contact_form.html:90
 #: theme/templates/modals/so_contacts.html:26
 #: theme/templates/registration/password_reset_form.html:32
 msgid "Email"
@@ -746,25 +749,22 @@ msgid "The contact details of the Regulators are as follows:"
 msgstr "Les coordonnées des Régulateurs sont les suivantes :"
 
 #: theme/templates/home/privacy_policy.html:55
-msgid "ILR: 17, rue du Fossé, L-1536 Luxembourg; Tel.: (+352) 28 228 228"
-msgstr "ILR : 17, rue du Fossé, L-1536 Luxembourg ; Tél. : (+352) 28 228 228"
+msgid ""
+"BIPT: Boulevard du Roi Albert II, 32 bte 10, 1000 Bruxelles; Tel.: (+32) 02 "
+"226 8888"
+msgstr ""
 
 #: theme/templates/home/privacy_policy.html:60
-msgid "CSSF: 283 Rte d'Arlon, 2991 Belair Luxembourg; Tel.: (+352) 26 25 11"
+msgid "NCCN: Rue Ducale 53, 1000 Bruxelles; Tel.: (+32) 02 506 47 11"
 msgstr ""
-"CSSF : 283 Rte d'Arlon, 2991 Belair Luxembourg ; Tél. : (+352) 26 25 11"
 
 #: theme/templates/home/privacy_policy.html:65
-msgid ""
-"HCPN: 46 Rue du Chateau, 6961 Senningen Niederanven; Tel.: (+352) 24 78 89 00"
+msgid "CCB: Rue de la Loi 18, 1000 Bruxelles; Tel.: (+32) 02 501 05 60"
 msgstr ""
-"HCPN : 46 Rue du Chateau, 6961 Senningen Niederanven ; Tél. : (+352) 24 78 "
-"89 00"
 
 #: theme/templates/home/privacy_policy.html:70
-msgid "CNPD: 15, Boulevard du Jazz, L-4370 Belvaux; Tel.: (+352) 26 10 60 -1"
+msgid "APD: Rue de la Presse 35, 1000 Bruxelles; Tel.: (+32) 02 274 48 00"
 msgstr ""
-"CNPD : 15, Boulevard du Jazz, L-4370 Belvaux ; Tél. : (+352) 26 10 60 -1"
 
 #: theme/templates/home/privacy_policy.html:78
 msgid "Processing of personal data and categories of processed data"
@@ -913,37 +913,37 @@ msgstr ""
 "d’utilisation."
 
 #: theme/templates/home/privacy_policy.html:171
+#| msgid ""
+#| "In the context of processing related to the SERIMA platform, the National "
+#| "Cybersecurity Competence Centre (NC3 - 122 rue Adolphe Fischer, L-1521 "
+#| "Luxembourg), which is part of the Luxembourg House of Cybersecurity "
+#| "(LHC), acts as a Processor on behalf of the Regulators."
 msgid ""
-"In the context of processing related to the SERIMA platform, the National "
-"Cybersecurity Competence Centre (NC3 - 122 rue Adolphe Fischer, L-1521 "
-"Luxembourg), which is part of the Luxembourg House of Cybersecurity (LHC), "
-"acts as a Processor on behalf of the Regulators."
+"In the context of processing related to the SERIMA platform, the Belgian "
+"Institute for Postal Services and Telecommunications (BIPT), acts as a "
+"Processor on behalf of the Regulators."
 msgstr ""
-"Dans le cadre des traitements liés à la plateforme SERIMA, le Centre "
-"National de Compétence en matière de Cybersécurité (NC3 - 122 rue Adolphe "
-"Fischer, L-1521 Luxembourg), lequel fait partie de la Luxembourg House of "
-"Cybersecurity (LHC), agit en tant que sous-traitant pour le compte des "
-"Régulateurs."
 
-#: theme/templates/home/privacy_policy.html:178
+#: theme/templates/home/privacy_policy.html:177
+#| msgid ""
+#| "The categories of Personal data mentioned in point 3 above are accessible "
+#| "to designated agents within the NC3 responsible for the proper "
+#| "functioning and maintenance of the SERIMA platform, in particular in the "
+#| "context of technical support to Users and to the extent that such access "
+#| "is necessary to provide this support."
 msgid ""
 "The categories of Personal data mentioned in point 3 above are accessible to "
-"designated agents within the NC3 responsible for the proper functioning and "
+"designated agents within the BIPT responsible for the proper functioning and "
 "maintenance of the SERIMA platform, in particular in the context of "
 "technical support to Users and to the extent that such access is necessary "
 "to provide this support."
 msgstr ""
-"Les catégories de données à caractère personnel mentionnées au point 3 ci-"
-"dessus sont accessibles aux agents désignés au sein du NC3 en charge du bon "
-"fonctionnement et de la maintenance de la Plateforme SERIMA, notamment dans "
-"le cadre du support technique aux Utilisateurs et dans la mesure où un tel "
-"accès est nécessaire pour fournir ce support."
 
-#: theme/templates/home/privacy_policy.html:188
+#: theme/templates/home/privacy_policy.html:187
 msgid "Operator's representations and warranties"
 msgstr "Déclarations et garanties de l’Opérateur"
 
-#: theme/templates/home/privacy_policy.html:191
+#: theme/templates/home/privacy_policy.html:190
 msgid ""
 "By providing Personal data under its sole responsibility, the Operator "
 "declares and warrants that it has obtained and will obtain all legally "
@@ -956,11 +956,11 @@ msgstr ""
 "personnes concernées par l'utilisation, le traitement et le transfert des "
 "données à caractère personnel."
 
-#: theme/templates/home/privacy_policy.html:200
+#: theme/templates/home/privacy_policy.html:199
 msgid "Technical and organisational measures"
 msgstr "Mesures techniques et organisationnelles"
 
-#: theme/templates/home/privacy_policy.html:203
+#: theme/templates/home/privacy_policy.html:202
 msgid ""
 "Technical and organisational measures are in place to ensure a high level of "
 "data security on SERIMA. These security measures are tested and updated "
@@ -970,11 +970,11 @@ msgstr ""
 "d’assurer un niveau élevé de sécurité des données sur SERIMA. Ces mesures de "
 "sécurité sont testées et mises à jour régulièrement."
 
-#: theme/templates/home/privacy_policy.html:211
+#: theme/templates/home/privacy_policy.html:210
 msgid "Retention period"
 msgstr "Durée de conservation"
 
-#: theme/templates/home/privacy_policy.html:214
+#: theme/templates/home/privacy_policy.html:213
 msgid ""
 "The Personal data required to create an account on SERIMA is retained for "
 "the entire duration of the account's existence. It is permanently deleted "
@@ -985,7 +985,7 @@ msgstr ""
 "Elles sont définitivement supprimées lorsque le compte en question est "
 "supprimé."
 
-#: theme/templates/home/privacy_policy.html:220
+#: theme/templates/home/privacy_policy.html:219
 msgid ""
 "Data related to log files as described in point 5 above may not be retained "
 "for more than two years. However, this period may be extended when necessary "
@@ -997,26 +997,27 @@ msgstr ""
 "aux fins de la constatation, de l'exercice ou de la défense d'un droit en "
 "justice."
 
-#: theme/templates/home/privacy_policy.html:227
+#: theme/templates/home/privacy_policy.html:226
+#| msgid ""
+#| "Notifications sent to Regulators via SERIMA are subject to an "
+#| "administrative retention period of ten years. At the end of this ten-year "
+#| "period, notifications may be retained beyond this period for archiving "
+#| "purposes in the public interest, following the retention rules determined "
+#| "by the Regulators in accordance with the Law of 17 August 2018 on "
+#| "archiving."
 msgid ""
 "Notifications sent to Regulators via SERIMA are subject to an administrative "
 "retention period of ten years. At the end of this ten-year period, "
 "notifications may be retained beyond this period for archiving purposes in "
 "the public interest, following the retention rules determined by the "
-"Regulators in accordance with the Law of 17 August 2018 on archiving."
+"Regulators in accordance with the Law of 25 June 1955 on archiving."
 msgstr ""
-"Une durée d’utilité administrative de dix ans est applicable aux "
-"notifications adressées aux Régulateurs via SERIMA. Au terme de ces dix ans, "
-"les notifications peuvent être conservées au-delà de cette durée à des fins "
-"d’archivage dans l’intérêt public suivant les règles de conservation "
-"déterminées par les Régulateurs conformément à la loi du 17 août 2018 "
-"relative à l’archivage."
 
-#: theme/templates/home/privacy_policy.html:237
+#: theme/templates/home/privacy_policy.html:236
 msgid "Rights of data subjects"
 msgstr "Droits des personnes concernées"
 
-#: theme/templates/home/privacy_policy.html:240
+#: theme/templates/home/privacy_policy.html:239
 msgid ""
 "Data subjects may access data concerning them and obtain a copy thereof "
 "(Article 15 of the GDPR), obtain the rectification of inaccurate or "
@@ -1036,67 +1037,74 @@ msgstr ""
 "règlement. Les personnes concernées peuvent faire valoir leurs droits en "
 "contactant le délégué à la protection des données du Régulateur compétent."
 
-#: theme/templates/home/privacy_policy.html:250
+#: theme/templates/home/privacy_policy.html:249
+#| msgid ""
+#| "With regard to the ILR, data subjects may exercise their rights by "
+#| "contacting the ILR's data protection officer: <a href=\"https://"
+#| "www.ilr.lu/informations-legales/protection-des-donnees/\" "
+#| "target=\"_blank\" rel=\"noopener noreferrer\">https://www.ilr.lu/"
+#| "informations-legales/protection-des-donnees/</a>."
 msgid ""
-"With regard to the ILR, data subjects may exercise their rights by "
-"contacting the ILR's data protection officer: <a href=\"https://www.ilr.lu/"
-"informations-legales/protection-des-donnees/\" target=\"_blank\" "
-"rel=\"noopener noreferrer\">https://www.ilr.lu/informations-legales/"
-"protection-des-donnees/</a>."
+"With regard to the BIPT, data subjects may exercise their rights by "
+"contacting the BIPT's data protection officer: <a href=\"https://www.bipt.be/"
+"consumers/bipt/protection-of-privacy\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">https://www.bipt.be/consumers/bipt/protection-of-privacy</a>."
 msgstr ""
-"En ce qui concerne l’ILR, les personnes concernées peuvent faire valoir "
-"leurs droits en contactant le délégué à la protection des données de l’ILR : "
-"<a href=\"https://www.ilr.lu/informations-legales/protection-des-donnees/\" "
-"target=\"_blank\" rel=\"noopener noreferrer\">https://www.ilr.lu/"
-"informations-legales/protection-des-donnees/</a>."
 
-#: theme/templates/home/privacy_policy.html:259
+#: theme/templates/home/privacy_policy.html:258
+#| msgid ""
+#| "With regard to the ILR, data subjects may exercise their rights by "
+#| "contacting the ILR's data protection officer: <a href=\"https://"
+#| "www.ilr.lu/informations-legales/protection-des-donnees/\" "
+#| "target=\"_blank\" rel=\"noopener noreferrer\">https://www.ilr.lu/"
+#| "informations-legales/protection-des-donnees/</a>."
 msgid ""
-"With regard to the CSSF, data subjects may exercise their rights by "
-"contacting the CSSF's data protection officer: <a "
-"href=\"mailto:dpo@cssf.lu\">dpo@cssf.lu</a>."
+"With regard to the NCCN, data subjects may exercise their rights by "
+"contacting the NCCN's data protection officer: <a href=\"https://"
+"crisiscenter.be/en/privacy-statement\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">https://crisiscenter.be/en/privacy-statement</a>.."
 msgstr ""
-"En ce qui concerne la CSSF, les personnes concernées peuvent faire valoir "
-"leurs droits en contactant le délégué à la protection des données de la "
-"CSSF : <a href=\"mailto:dpo@cssf.lu\">dpo@cssf.lu</a>."
 
-#: theme/templates/home/privacy_policy.html:265
+#: theme/templates/home/privacy_policy.html:266
+#| msgid ""
+#| "With regard to the CNPD, data subjects may exercise their rights by "
+#| "contacting the CNPD's data protection officer: <a "
+#| "href=\"mailto:dpo@cnpd.lu\">dpo@cnpd.lu</a>."
 msgid ""
-"With regard to the HCPN, data subjects may exercise their rights by "
-"contacting the HCPN's data protection officer: <a "
-"href=\"mailto:info@cgpd.etat.lu\">info@cgpd.etat.lu</a>."
+"With regard to the CCB, data subjects may exercise their rights by "
+"contacting the CCB's data protection officer via the <a href=\"https://"
+"ccb.belgium.be/personal-data\">CCB Belgium Privacy Policy.</a>."
 msgstr ""
-"En ce qui concerne l’HCPN, les personnes concernées peuvent faire valoir "
-"leurs droits en contactant le délégué à la protection des données de "
-"l’HCPN : <a href=\"mailto:info@cgpd.etat.lu\">info@cgpd.etat.lu</a>."
 
-#: theme/templates/home/privacy_policy.html:271
+#: theme/templates/home/privacy_policy.html:272
+#| msgid ""
+#| "With regard to the CNPD, data subjects may exercise their rights by "
+#| "contacting the CNPD's data protection officer: <a "
+#| "href=\"mailto:dpo@cnpd.lu\">dpo@cnpd.lu</a>."
 msgid ""
-"With regard to the CNPD, data subjects may exercise their rights by "
-"contacting the CNPD's data protection officer: <a "
-"href=\"mailto:dpo@cnpd.lu\">dpo@cnpd.lu</a>."
+"With regard to the APD, data subjects may exercise their rights by "
+"contacting the APD's data protection officer: <a href=\"mailto:dpo@apd-"
+"gba.be\">dpo@apd-gba.be</a>."
 msgstr ""
-"En ce qui concerne la CNPD, les personnes concernées peuvent faire valoir "
-"leurs droits en contactant le délégué à la protection des données de la "
-"CNPD : <a href=\"mailto:dpo@cnpd.lu\">dpo@cnpd.lu</a>."
 
-#: theme/templates/home/privacy_policy.html:279
+#: theme/templates/home/privacy_policy.html:280
 msgid "Complaints"
 msgstr "Réclamation"
 
-#: theme/templates/home/privacy_policy.html:282
+#: theme/templates/home/privacy_policy.html:283
+#| msgid ""
+#| "Individuals who believe that the processing of data via SERIMA "
+#| "constitutes a violation of the GDPR may lodge a complaint with the CNPD "
+#| "using the <a href=\"https://cnpd.public.lu/fr/particuliers/faire-valoir/"
+#| "formulaire-plainte.html\" target=\"_blank\" rel=\"noopener "
+#| "noreferrer\">form available on its website</a>."
 msgid ""
 "Individuals who believe that the processing of data via SERIMA constitutes a "
-"violation of the GDPR may lodge a complaint with the CNPD using the <a "
-"href=\"https://cnpd.public.lu/fr/particuliers/faire-valoir/formulaire-"
-"plainte.html\" target=\"_blank\" rel=\"noopener noreferrer\">form available "
-"on its website</a>."
+"violation of the GDPR may lodge a complaint with the APD using the <a "
+"href=\"https://www.autoriteprotectiondonnees.be/citoyen/agir/introduire-une-"
+"plainte\" target=\"_blank\" rel=\"noopener noreferrer\">APD Complaint "
+"Submission Portal</a>."
 msgstr ""
-"Les personnes qui estiment que le traitement de données effectué via SERIMA "
-"constitue une violation du RGPD peuvent introduire une réclamation auprès de "
-"la CNPD, via le <a href=\"https://cnpd.public.lu/fr/particuliers/faire-"
-"valoir/formulaire-plainte.html\" target=\"_blank\" rel=\"noopener "
-"noreferrer\">formulaire disponible sur son site</a>."
 
 #: theme/templates/home/sitemap.html:7
 msgid "Sitemap"
@@ -2099,7 +2107,7 @@ msgstr "Notifier un incident"
 
 #: theme/templates/incidents/base.html:28
 #: theme/templates/modals/create_report_project.html:80
-#: theme/templates/modals/export_incidents.html:81
+#: theme/templates/modals/export_incidents.html:54
 #: theme/templates/modals/export_security_objectives.html:40
 #: theme/templates/security_objectives/base.html:40
 msgid "Export"
@@ -2111,44 +2119,59 @@ msgstr "Exporter"
 msgid "Legal Entity Name"
 msgstr "Nom de l'entité légale"
 
-#: theme/templates/incidents/contact_form.html:12
+#: theme/templates/incidents/contact_form.html:19
+msgid "I want to notify for another legal entity"
+msgstr ""
+
+#: theme/templates/incidents/contact_form.html:25
+#, python-format
+msgid "Back to %(name)s"
+msgstr ""
+
+#: theme/templates/incidents/contact_form.html:31
+msgid ""
+"The incident will not be linked to any operator: only you and the regulator "
+"will see it until you assign it to an operator you are attached to."
+msgstr ""
+
+#: theme/templates/incidents/contact_form.html:40
 #: theme/templates/modals/contacts_incident.html:24
 #: theme/templates/report/incidents/contacts.html:18
 msgid "Contact Information"
 msgstr "Information de contact"
 
-#: theme/templates/incidents/contact_form.html:16
-#: theme/templates/incidents/contact_form.html:49
+#: theme/templates/incidents/contact_form.html:44
+#: theme/templates/incidents/contact_form.html:77
 msgid "Job title"
 msgstr "Intitulé du poste"
 
-#: theme/templates/incidents/contact_form.html:24
-#: theme/templates/incidents/contact_form.html:57
+#: theme/templates/incidents/contact_form.html:52
+#: theme/templates/incidents/contact_form.html:85
 #: theme/templates/registration/signup.html:32
 msgid "Last name"
 msgstr "Nom"
 
-#: theme/templates/incidents/contact_form.html:32
-#: theme/templates/incidents/contact_form.html:65
+#: theme/templates/incidents/contact_form.html:60
+#: theme/templates/incidents/contact_form.html:93
 msgid "Telephone"
 msgstr "Téléphone"
 
-#: theme/templates/incidents/contact_form.html:40
+#: theme/templates/incidents/contact_form.html:68
 #: theme/templates/modals/contacts_incident.html:50
 #: theme/templates/report/incidents/contacts.html:66
 msgid "Technical Contact Information"
 msgstr "Informations du contact technique"
 
-#: theme/templates/incidents/contact_form.html:43
+#: theme/templates/incidents/contact_form.html:71
 msgid "Is the contact also the technical contact?"
 msgstr ""
 "La personne de contact est-elle également la personne de contact technique ?"
 
-#: theme/templates/incidents/contact_form.html:74
+#: theme/templates/incidents/contact_form.html:102
 msgid "References"
 msgstr "Références"
 
-#: theme/templates/incidents/contact_form.html:76
+#: theme/templates/incidents/contact_form.html:104
 msgid "Optional"
 msgstr "Optionnel"
 
@@ -2157,13 +2180,13 @@ msgid "Report an incident"
 msgstr "Signaler un incident"
 
 #: theme/templates/incidents/declaration.html:41
-#: theme/templates/incidents/incidents_base.html:154
+#: theme/templates/incidents/incidents_base.html:167
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:18
 msgid "Creation date"
 msgstr "Date de création"
 
 #: theme/templates/incidents/declaration.html:49
-#: theme/templates/incidents/incidents_base.html:145
+#: theme/templates/incidents/incidents_base.html:158
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:17
 #: theme/templates/modals/so_dashboard_hide_columns.html:17
 #: theme/templates/report/security_objectives/cover.html:53
@@ -2183,7 +2206,7 @@ msgid "Contacts"
 msgstr "Contacts"
 
 #: theme/templates/incidents/declaration.html:79
-#: theme/templates/incidents/incidents_base.html:230
+#: theme/templates/incidents/incidents_base.html:243
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:30
 #: theme/templates/report/incidents/cover.html:19
 #: theme/templates/report/incidents/details.html:11
@@ -2201,7 +2224,7 @@ msgid "Company"
 msgstr "Entreprise"
 
 #: theme/templates/incidents/declaration.html:93
-#: theme/templates/incidents/incidents_base.html:221
+#: theme/templates/incidents/incidents_base.html:234
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:29
 #: theme/templates/modals/reporting_dashboard_hide_columns.html:20
 #: theme/templates/reporting/dashboard.html:103
@@ -2243,14 +2266,14 @@ msgid "Filter incidents by status, sector, etc"
 msgstr "Filtrer les incidents par statut, secteur, etc."
 
 #: theme/templates/incidents/incidents_base.html:42
-#: theme/templates/incidents/incidents_base.html:663
+#: theme/templates/incidents/incidents_base.html:710
 #: theme/templates/reporting/add_recommendations.html:42
 #: theme/templates/reporting/add_recommendations.html:43
 #: theme/templates/reporting/add_recommendations.html:60
 #: theme/templates/reporting/dashboard.html:35
 #: theme/templates/reporting/dashboard.html:322
 #: theme/templates/reporting/project_dashboard.html:65
-#: theme/templates/reporting/project_dashboard.html:354
+#: theme/templates/reporting/project_dashboard.html:355
 #: theme/templates/security_objectives/so_dashboard_base.html:37
 #: theme/templates/security_objectives/so_dashboard_base.html:431
 msgid "Filter"
@@ -2296,13 +2319,13 @@ msgid "Closed"
 msgstr "Clôturé"
 
 #: theme/templates/incidents/incidents_base.html:96
-#: theme/templates/operator/so_dashboard.html:151
+#: theme/templates/operator/so_dashboard.html:150
 msgid "Unsubmitted"
 msgstr "Non remis"
 
 #: theme/templates/incidents/incidents_base.html:100
-#: theme/templates/operator/so_dashboard.html:139
-#: theme/templates/regulator/so_dashboard.html:129
+#: theme/templates/operator/so_dashboard.html:138
+#: theme/templates/regulator/so_dashboard.html:128
 msgid "Under review"
 msgstr "Revue en cours"
 
@@ -2315,54 +2338,67 @@ msgid "Late submission"
 msgstr "Soumission tardive"
 
 #: theme/templates/incidents/incidents_base.html:112
-#: theme/templates/operator/so_dashboard.html:145
-#: theme/templates/regulator/so_dashboard.html:135
+#: theme/templates/operator/so_dashboard.html:144
+#: theme/templates/regulator/so_dashboard.html:134
 #: theme/templates/security_objectives/declaration.html:381
 msgid "Revision required"
 msgstr "Améliorations requises"
 
 #: theme/templates/incidents/incidents_base.html:116
-#: theme/templates/operator/so_dashboard.html:133
-#: theme/templates/regulator/so_dashboard.html:117
+#: theme/templates/operator/so_dashboard.html:132
+#: theme/templates/regulator/so_dashboard.html:116
 msgid "Passed"
 msgstr "Réussi"
 
-#: theme/templates/incidents/incidents_base.html:126
+#: theme/templates/incidents/incidents_base.html:129
+#, python-format
+msgid "%(counter)s incident is awaiting assignment to an operator."
+msgid_plural "%(counter)s incidents are awaiting assignment to an operator."
+msgstr[0] ""
+msgstr[1] ""
+
+#: theme/templates/incidents/incidents_base.html:131
+msgid ""
+"Until you assign them, only you and the regulator can see them. Use the More "
+"options menu of each incident."
+msgstr ""
+
+#: theme/templates/incidents/incidents_base.html:139
 msgid "Incidents table"
 msgstr "Tableau des incidents"
 
-#: theme/templates/incidents/incidents_base.html:163
+#: theme/templates/incidents/incidents_base.html:176
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:19
 msgid "Detection date"
 msgstr "Date de détection"
 
-#: theme/templates/incidents/incidents_base.html:172
+#: theme/templates/incidents/incidents_base.html:185
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:20
 msgid "Start date"
 msgstr "Date de début"
 
-#: theme/templates/incidents/incidents_base.html:181
+#: theme/templates/incidents/incidents_base.html:194
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:21
 msgid "Resolution date"
 msgstr "Date de résolution"
 
-#: theme/templates/incidents/incidents_base.html:191
+#: theme/templates/incidents/incidents_base.html:204
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:23
 msgid "Operator Acronym"
 msgstr "Acronyme de l'opérateur"
 
-#: theme/templates/incidents/incidents_base.html:200
+#: theme/templates/incidents/incidents_base.html:213
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:24
 msgid "Operator Name"
 msgstr "Nom de l'opérateur"
 
-#: theme/templates/incidents/incidents_base.html:211
+#: theme/templates/incidents/incidents_base.html:224
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:27
 #: theme/templates/report/incidents/details.html:35
 msgid "Regulator"
 msgstr "Régulateur"
 
-#: theme/templates/incidents/incidents_base.html:239
+#: theme/templates/incidents/incidents_base.html:252
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:31
 #: theme/templates/modals/reporting_dashboard_hide_columns.html:23
 #: theme/templates/modals/so_dashboard_hide_columns.html:27
@@ -2373,7 +2409,7 @@ msgstr "Régulateur"
 msgid "Sectors"
 msgstr "Secteurs"
 
-#: theme/templates/incidents/incidents_base.html:247
+#: theme/templates/incidents/incidents_base.html:260
 #: theme/templates/modals/create_report_project.html:42
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:32
 #: theme/templates/report/base/template.html:8
@@ -2382,7 +2418,7 @@ msgstr "Secteurs"
 msgid "Report"
 msgstr "Rapport"
 
-#: theme/templates/incidents/incidents_base.html:251
+#: theme/templates/incidents/incidents_base.html:264
 #: theme/templates/parts/api_keys_table.html:30
 #: theme/templates/reporting/dashboard.html:131
 #: theme/templates/reporting/recommendations.html:56
@@ -2390,55 +2426,67 @@ msgstr "Rapport"
 msgid "Actions"
 msgstr "Actions"
 
-#: theme/templates/incidents/incidents_base.html:259
+#: theme/templates/incidents/incidents_base.html:272
 msgid "Column settings"
 msgstr "Réglage des colonnes"
 
-#: theme/templates/incidents/incidents_base.html:282
-#: theme/templates/incidents/incidents_base.html:285
+#: theme/templates/incidents/incidents_base.html:297
+#: theme/templates/incidents/incidents_base.html:300
 msgid "Incident with significant impact"
 msgstr "Incident à impact significatif"
 
-#: theme/templates/incidents/incidents_base.html:291
-#: theme/templates/incidents/incidents_base.html:294
+#: theme/templates/incidents/incidents_base.html:306
+#: theme/templates/incidents/incidents_base.html:309
 msgid "No significant impact"
 msgstr "Impact non significatif"
 
-#: theme/templates/incidents/incidents_base.html:301
-#: theme/templates/incidents/incidents_base.html:304
+#: theme/templates/incidents/incidents_base.html:316
+#: theme/templates/incidents/incidents_base.html:319
 msgid "The incident is still ongoing"
 msgstr "L'incident est en cours"
 
-#: theme/templates/incidents/incidents_base.html:310
-#: theme/templates/incidents/incidents_base.html:313
+#: theme/templates/incidents/incidents_base.html:325
+#: theme/templates/incidents/incidents_base.html:328
 msgid "The incident has been closed"
 msgstr "L'incident est clos"
 
-#: theme/templates/incidents/incidents_base.html:326
+#: theme/templates/incidents/incidents_base.html:332
+msgid "To assign"
+msgstr ""
+
+#: theme/templates/incidents/incidents_base.html:334
+msgid "Not assigned"
+msgstr ""
+
+#: theme/templates/incidents/incidents_base.html:346
 msgid "Last update date"
 msgstr "Date de la dernière mise à jour"
 
-#: theme/templates/incidents/incidents_base.html:342
+#: theme/templates/incidents/incidents_base.html:362
 msgid "Incident notification submission date"
 msgstr "Date de soumission de la notification d'incident"
 
-#: theme/templates/incidents/incidents_base.html:359
+#: theme/templates/incidents/incidents_base.html:379
 #: theme/templates/report/incidents/timeline.html:27
 msgid "Incident detection date"
 msgstr "Date de détection de l’incident"
 
-#: theme/templates/incidents/incidents_base.html:380
+#: theme/templates/incidents/incidents_base.html:400
 #: theme/templates/report/incidents/timeline.html:35
 msgid "Incident start date"
 msgstr "Date de début de l’incident"
 
-#: theme/templates/incidents/incidents_base.html:402
+#: theme/templates/incidents/incidents_base.html:422
 #: theme/templates/report/incidents/timeline.html:43
 msgid "Incident resolution date"
 msgstr "Date de résolution de l'incident"
 
-#: theme/templates/incidents/incidents_base.html:533
-#: theme/templates/incidents/incidents_base.html:535
+#: theme/templates/incidents/incidents_base.html:478
+msgid "Awaiting assignment to an operator"
+msgstr ""
+
+#: theme/templates/incidents/incidents_base.html:558
+#: theme/templates/incidents/incidents_base.html:560
 #: theme/templates/modals/report_versions.html:7
 #: theme/templates/modals/report_versions.html:21
 #: theme/templates/modals/so_versions.html:7
@@ -2455,18 +2503,18 @@ msgstr "Date de résolution de l'incident"
 msgid "Version control"
 msgstr "Gestion de versions"
 
-#: theme/templates/incidents/incidents_base.html:543
-#: theme/templates/incidents/incidents_base.html:566
 #: theme/templates/incidents/incidents_base.html:568
+#: theme/templates/incidents/incidents_base.html:591
+#: theme/templates/incidents/incidents_base.html:593
 msgid "Download PDF report"
 msgstr "Télécharger le rapport PDF"
 
-#: theme/templates/incidents/incidents_base.html:576
+#: theme/templates/incidents/incidents_base.html:601
 msgid "More options"
 msgstr "Plus d'options"
 
-#: theme/templates/incidents/incidents_base.html:589
-#: theme/templates/incidents/incidents_base.html:590
+#: theme/templates/incidents/incidents_base.html:614
+#: theme/templates/incidents/incidents_base.html:615
 #: theme/templates/modals/access_log_base.html:17
 #: theme/templates/reporting/dashboard.html:278
 #: theme/templates/security_objectives/so_dashboard_base.html:323
@@ -2475,22 +2523,26 @@ msgstr "Plus d'options"
 msgid "Access Log"
 msgstr "Journal des accès"
 
-#: theme/templates/incidents/incidents_base.html:610
+#: theme/templates/incidents/incidents_base.html:626
+msgid "Assign to an operator"
+msgstr ""
+
+#: theme/templates/incidents/incidents_base.html:647
 msgid "No incident reports have been submitted yet."
 msgstr "Aucun rapport d'incident n'a encore été soumis."
 
-#: theme/templates/incidents/incidents_base.html:684
+#: theme/templates/incidents/incidents_base.html:734
 #: theme/templates/reporting/add_recommendations.html:80
 #: theme/templates/reporting/dashboard.html:344
-#: theme/templates/reporting/project_dashboard.html:373
+#: theme/templates/reporting/project_dashboard.html:374
 #: theme/templates/security_objectives/so_dashboard_base.html:456
 msgid "Reset"
 msgstr "Réinitialiser"
 
-#: theme/templates/incidents/incidents_base.html:687
+#: theme/templates/incidents/incidents_base.html:737
 #: theme/templates/reporting/add_recommendations.html:83
 #: theme/templates/reporting/dashboard.html:347
-#: theme/templates/reporting/project_dashboard.html:376
+#: theme/templates/reporting/project_dashboard.html:377
 #: theme/templates/security_objectives/so_dashboard_base.html:459
 msgid "Search"
 msgstr "Rechercher"
@@ -2562,6 +2614,70 @@ msgstr "Action"
 msgid "No entries"
 msgstr "Aucun élément"
 
+#: theme/templates/modals/assign_incident.html:5
+msgid "Assign incident"
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:17
+msgid "Declared legal entity:"
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:22
+msgid "Operator"
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:29
+#, python-format
+msgid "Operators of %%(user)s"
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:30
+msgid "Operators of the user who notified the incident"
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:31
+msgid "Other operators"
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:33
+msgid "Select an operator"
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:38
+msgid "Only the operators you are attached to are listed."
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:39
+msgid "The operators of the user who notified the incident are listed first."
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:40
+msgid "The user who notified the incident"
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:46
+msgid ""
+"The selected operator differs from the declared legal entity. Check that the "
+"incident concerns this operator before confirming."
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:51
+#, python-format
+msgid ""
+"%%(user)s is not a member of %%(operator)s and will lose access to this "
+"incident."
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:56
+#, python-format
+msgid ""
+"All users of %%(operator)s will have access to this incident and its reports."
+msgstr ""
+
+#: theme/templates/modals/assign_incident.html:69
+msgid "Confirm assignment"
+msgstr ""
+
 #: theme/templates/modals/contacts_incident.html:27
 msgid "Contact and Technical Contact Information"
 msgstr ""
@@ -2574,7 +2690,7 @@ msgstr "Dupliquer la déclaration des objectifs de sécurité sélectionnée ver
 #: theme/templates/modals/copy_so_declaration.html:34
 #: theme/templates/modals/create_report_project.html:98
 #: theme/templates/operator/so_dashboard.html:98
-#: theme/templates/operator/so_dashboard.html:171
+#: theme/templates/operator/so_dashboard.html:170
 #: theme/templates/reporting/dashboard.html:269
 msgid "Duplicate"
 msgstr "Dupliquer"
@@ -2663,12 +2779,12 @@ msgstr "Êtes-vous sûr de vouloir supprimer l'incident ?"
 #: theme/templates/modals/delete_report_project.html:27
 #: theme/templates/modals/delete_report_recommendation.html:28
 #: theme/templates/modals/delete_so_declaration.html:27
-#: theme/templates/operator/incidents.html:118
-#: theme/templates/operator/incidents.html:121
-#: theme/templates/operator/so_dashboard.html:122
-#: theme/templates/operator/so_dashboard.html:177
-#: theme/templates/regulator/so_dashboard.html:106
-#: theme/templates/regulator/so_dashboard.html:161
+#: theme/templates/operator/incidents.html:117
+#: theme/templates/operator/incidents.html:120
+#: theme/templates/operator/so_dashboard.html:121
+#: theme/templates/operator/so_dashboard.html:176
+#: theme/templates/regulator/so_dashboard.html:105
+#: theme/templates/regulator/so_dashboard.html:160
 #: theme/templates/reporting/dashboard.html:290
 #: theme/templates/reporting/recommendations.html:78
 msgid "Delete"
@@ -2700,7 +2816,7 @@ msgstr ""
 "Êtes-vous certain de vouloir supprimer la déclaration des objectifs de "
 "sécurité ?"
 
-#: theme/templates/modals/export_incidents.html:15
+#: theme/templates/modals/export_incidents.html:17
 msgid "Export incidents"
 msgstr "Exporter les incidents"
 
@@ -2872,13 +2988,13 @@ msgstr "Editer"
 msgid "Download"
 msgstr "Télécharger"
 
-#: theme/templates/operator/so_dashboard.html:159
-#: theme/templates/regulator/so_dashboard.html:149
+#: theme/templates/operator/so_dashboard.html:158
+#: theme/templates/regulator/so_dashboard.html:148
 msgid "Versioning"
 msgstr "Gestion des versions"
 
-#: theme/templates/operator/so_dashboard.html:165
-#: theme/templates/regulator/so_dashboard.html:155
+#: theme/templates/operator/so_dashboard.html:164
+#: theme/templates/regulator/so_dashboard.html:154
 msgid "Editing"
 msgstr "Editer"
 
@@ -2941,11 +3057,6 @@ msgstr "Révoquer %(name)s"
 msgid "You have no API keys."
 msgstr "Vous ne disposez d'aucune clé API."
 
-#: theme/templates/parts/footer.html:12
-#: theme/templates/parts/footer_admin.html:10
-msgid "A platform developed by"
-msgstr "Une plateforme développée par"
-
 #: theme/templates/parts/footer.html:36
 #: theme/templates/parts/footer_admin.html:28
 #: theme/templates/parts/footer_admin.html:30
@@ -2966,6 +3077,10 @@ msgstr "Politique de cookies"
 #: theme/templates/parts/footer_admin.html:43
 msgid "Accessibility statement"
 msgstr "Déclaration d'accessibilité"
+
+#: theme/templates/parts/footer_admin.html:10
+msgid "A platform developed by"
+msgstr "Une plateforme développée par"
 
 #: theme/templates/parts/header.html:9
 #: theme/templates/registration/base.html:20
@@ -3220,11 +3335,11 @@ msgstr "Sélectionner"
 msgid "Email address"
 msgstr "Adresse de courrier électronique"
 
-#: theme/templates/regulator/so_dashboard.html:123
+#: theme/templates/regulator/so_dashboard.html:122
 msgid "Passed and sent"
 msgstr "Approuvé et envoyé"
 
-#: theme/templates/regulator/so_dashboard.html:141
+#: theme/templates/regulator/so_dashboard.html:140
 msgid "Revision required and sent"
 msgstr "Améliorations requises et envoyé"
 
@@ -3421,7 +3536,7 @@ msgstr "Tout désélectionner"
 msgid "Select all"
 msgstr "Tout sélectionner"
 
-#: theme/templates/reporting/project_dashboard.html:339
+#: theme/templates/reporting/project_dashboard.html:340
 msgid "Generate report(s)"
 msgstr "Générer le(s) rapport(s)"
 
