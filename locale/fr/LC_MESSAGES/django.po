@@ -15,47 +15,47 @@ msgstr ""
 
 #: theme/globals.py:5
 msgid "Province of Antwerp"
-msgstr ""
+msgstr "Province d'Anvers"
 
 #: theme/globals.py:6
 msgid "Province of Limburg"
-msgstr ""
+msgstr "Province du Limbourg"
 
 #: theme/globals.py:7
 msgid "Province of West Flanders"
-msgstr ""
+msgstr "Province de Flandre Occidentale"
 
 #: theme/globals.py:8
 msgid "Province of East Flanders"
-msgstr ""
+msgstr "Province de Flandre Orientale"
 
 #: theme/globals.py:9
 msgid "Province of Hainaut"
-msgstr ""
+msgstr "Province du Hainaut"
 
 #: theme/globals.py:10
 msgid "Province of Liège"
-msgstr ""
+msgstr "Province de Liège"
 
 #: theme/globals.py:11
 msgid "Province of Luxembourg"
-msgstr ""
+msgstr "Province du Luxembourg"
 
 #: theme/globals.py:12
 msgid "Province of Namur"
-msgstr ""
+msgstr "Province de Namur"
 
 #: theme/globals.py:13
 msgid "Province of Flemish Brabant"
-msgstr ""
+msgstr "Province bu Brabant Flamand"
 
 #: theme/globals.py:14
 msgid "Province of Walloon Brabant"
-msgstr ""
+msgstr "Province du Brabant Wallon"
 
 #: theme/globals.py:15
 msgid "Brussels-Capital Region"
-msgstr ""
+msgstr "Région de Bruxelles-Capitale"
 
 #: theme/templates/account/api_keys.html:5
 #: theme/templates/account/api_keys.html:16
@@ -67,7 +67,7 @@ msgstr "Clés API"
 #: theme/templates/account/api_keys.html:21
 #: theme/templates/api/swagger_ui.html:5 theme/templates/api/swagger_ui.html:23
 msgid "API documentation"
-msgstr "Documention de l'API"
+msgstr "Documentation de l'API"
 
 #: theme/templates/account/api_keys.html:26
 #: theme/templates/modals/create_api_key.html:9
@@ -643,7 +643,7 @@ msgid ""
 "User's computer or mobile device after the end of the session for less than "
 "an hour."
 msgstr ""
-"Toutefois les cookies persistants, sauf action de l’Utilisateur, restent sur "
+"Toutefois, les cookies persistants, sauf action de l’Utilisateur, restent sur "
 "l'ordinateur ou le portable de l'Utilisateur après la fin de la session pour "
 "une durée de moins d’une heure."
 
@@ -682,10 +682,10 @@ msgstr "Signaler les incidents de cybersécurité à l'autorité compétente"
 #: theme/templates/home/index.html:43
 msgid ""
 "A self-assessment module to fulfill security objectives evaluation and "
-"provide evidences for security measures in place"
+"provide evidence for security measures in place"
 msgstr ""
 "Un module d'auto-évaluation pour évaluer les objectifs de sécurité et "
-"fournir les évidences concernant les mesures en place"
+"fournir les preuves concernant les mesures en place"
 
 #: theme/templates/home/index.html:45
 msgid ""
@@ -763,7 +763,7 @@ msgstr ""
 
 #: theme/templates/home/privacy_policy.html:70
 msgid "APD: Rue de la Presse 35, 1000 Bruxelles; Tel.: (+32) 02 274 48 00"
-msgstr ""
+msgstr "APD: Rue de la Presse 35, 1000 Bruxelles; Tel.: (+32) 02 274 48 00"
 
 #: theme/templates/home/privacy_policy.html:78
 msgid "Processing of personal data and categories of processed data"
