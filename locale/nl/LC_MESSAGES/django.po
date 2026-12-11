@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 15:13+0100\n"
+"POT-Creation-Date: 2026-12-11 12:42+0100\n"
 "PO-Revision-Date: 2026-12-07 13:59+0000\n"
 "Last-Translator: Christophe Vermeulen <Christophe.Vermeulen@ibpt.be>\n"
 "Language: nl\n"
@@ -151,7 +151,7 @@ msgstr ""
 #: theme/templates/admin/import_export_extensions/celery_import_results.html:53
 #: theme/templates/incidents/declaration.html:314
 #: theme/templates/operator/so_dashboard.html:21
-#: theme/templates/security_objectives/declaration.html:196
+#: theme/templates/security_objectives/declaration.html:185
 msgid "Submit"
 msgstr "Indienen"
 
@@ -190,12 +190,12 @@ msgstr "Opgelet"
 #: theme/templates/modals/delete_incident.html:26
 #: theme/templates/modals/delete_report_project.html:24
 #: theme/templates/modals/delete_report_recommendation.html:22
-#: theme/templates/modals/delete_so_declaration.html:24
+#: theme/templates/modals/delete_so_declaration.html:38
 #: theme/templates/modals/export_incidents.html:51
 #: theme/templates/modals/export_security_objectives.html:37
 #: theme/templates/modals/revoke_api_key.html:28
 #: theme/templates/reporting/add_recommendations.html:34
-#: theme/templates/reporting/project_dashboard.html:334
+#: theme/templates/reporting/project_dashboard.html:327
 msgid "Cancel"
 msgstr "Annuleren"
 
@@ -246,7 +246,6 @@ msgstr "Vervangen door"
 #: theme/templates/modals/delete_so_declaration.html:12
 #: theme/templates/modals/export_incidents.html:22
 #: theme/templates/modals/export_security_objectives.html:17
-#: theme/templates/modals/import_so_declaration.html:16
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:11
 #: theme/templates/modals/previous_answer.html:11
 #: theme/templates/modals/report_versions.html:12
@@ -268,9 +267,9 @@ msgstr "Vervangen door"
 #: theme/templates/parts/messages.html:17
 #: theme/templates/reporting/add_recommendations.html:65
 #: theme/templates/reporting/dashboard.html:327
-#: theme/templates/reporting/project_dashboard.html:360
-#: theme/templates/security_objectives/declaration.html:204
-#: theme/templates/security_objectives/declaration.html:630
+#: theme/templates/reporting/project_dashboard.html:353
+#: theme/templates/security_objectives/declaration.html:193
+#: theme/templates/security_objectives/declaration.html:619
 #: theme/templates/security_objectives/so_dashboard_base.html:436
 msgid "Close"
 msgstr "Sluiten"
@@ -531,7 +530,7 @@ msgstr ""
 #: theme/templates/modals/review_comment_report.html:31
 #: theme/templates/modals/review_comment_so_declaration.html:42
 #: theme/templates/regulator/so_dashboard.html:19
-#: theme/templates/security_objectives/declaration.html:182
+#: theme/templates/security_objectives/declaration.html:171
 msgid "Send"
 msgstr "Verzenden"
 
@@ -885,11 +884,6 @@ msgstr ""
 "Regulatoren, in overeenstemming met de Gebruiksvoorwaarden."
 
 #: theme/templates/home/privacy_policy.html:171
-#| msgid ""
-#| "In the context of processing related to the SERIMA platform, the National "
-#| "Cybersecurity Competence Centre (NC3 - 122 rue Adolphe Fischer, L-1521 "
-#| "Luxembourg), which is part of the Luxembourg House of Cybersecurity "
-#| "(LHC), acts as a Processor on behalf of the Regulators."
 msgid ""
 "In the context of processing related to the SERIMA platform, the Belgian "
 "Institute for Postal Services and Telecommunications (BIPT), acts as a "
@@ -897,12 +891,6 @@ msgid ""
 msgstr ""
 
 #: theme/templates/home/privacy_policy.html:177
-#| msgid ""
-#| "The categories of Personal data mentioned in point 3 above are accessible "
-#| "to designated agents within the NC3 responsible for the proper "
-#| "functioning and maintenance of the SERIMA platform, in particular in the "
-#| "context of technical support to Users and to the extent that such access "
-#| "is necessary to provide this support."
 msgid ""
 "The categories of Personal data mentioned in point 3 above are accessible to "
 "designated agents within the BIPT responsible for the proper functioning and "
@@ -968,13 +956,6 @@ msgstr ""
 "uit te oefenen of te onderbouwen."
 
 #: theme/templates/home/privacy_policy.html:226
-#| msgid ""
-#| "Notifications sent to Regulators via SERIMA are subject to an "
-#| "administrative retention period of ten years. At the end of this ten-year "
-#| "period, notifications may be retained beyond this period for archiving "
-#| "purposes in the public interest, following the retention rules determined "
-#| "by the Regulators in accordance with the Law of 17 August 2018 on "
-#| "archiving."
 msgid ""
 "Notifications sent to Regulators via SERIMA are subject to an administrative "
 "retention period of ten years. At the end of this ten-year period, "
@@ -1007,12 +988,6 @@ msgstr ""
 "nemen met de functionaris voor gegevensbescherming van de bevoegde Regulator."
 
 #: theme/templates/home/privacy_policy.html:249
-#| msgid ""
-#| "With regard to the ILR, data subjects may exercise their rights by "
-#| "contacting the ILR's data protection officer: <a href=\"https://"
-#| "www.ilr.lu/informations-legales/protection-des-donnees/\" "
-#| "target=\"_blank\" rel=\"noopener noreferrer\">https://www.ilr.lu/"
-#| "informations-legales/protection-des-donnees/</a>."
 msgid ""
 "With regard to the BIPT, data subjects may exercise their rights by "
 "contacting the BIPT's data protection officer: <a href=\"https://www.bipt.be/"
@@ -1021,52 +996,33 @@ msgid ""
 msgstr ""
 
 #: theme/templates/home/privacy_policy.html:258
-#| msgid ""
-#| "With regard to the ILR, data subjects may exercise their rights by "
-#| "contacting the ILR's data protection officer: <a href=\"https://"
-#| "www.ilr.lu/informations-legales/protection-des-donnees/\" "
-#| "target=\"_blank\" rel=\"noopener noreferrer\">https://www.ilr.lu/"
-#| "informations-legales/protection-des-donnees/</a>."
 msgid ""
 "With regard to the NCCN, data subjects may exercise their rights by "
 "contacting the NCCN's data protection officer: <a href=\"https://"
 "crisiscenter.be/en/privacy-statement\" target=\"_blank\" rel=\"noopener "
-"noreferrer\">https://crisiscenter.be/en/privacy-statement</a>.."
+"noreferrer\">https://crisiscenter.be/en/privacy-statement</a>."
 msgstr ""
 
-#: theme/templates/home/privacy_policy.html:266
-#| msgid ""
-#| "With regard to the CNPD, data subjects may exercise their rights by "
-#| "contacting the CNPD's data protection officer: <a "
-#| "href=\"mailto:dpo@cnpd.lu\">dpo@cnpd.lu</a>."
+#: theme/templates/home/privacy_policy.html:267
 msgid ""
 "With regard to the CCB, data subjects may exercise their rights by "
 "contacting the CCB's data protection officer via the <a href=\"https://"
-"ccb.belgium.be/personal-data\">CCB Belgium Privacy Policy.</a>."
+"ccb.belgium.be/personal-data\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">CCB Belgium Privacy Policy.</a>."
 msgstr ""
 
-#: theme/templates/home/privacy_policy.html:272
-#| msgid ""
-#| "With regard to the CNPD, data subjects may exercise their rights by "
-#| "contacting the CNPD's data protection officer: <a "
-#| "href=\"mailto:dpo@cnpd.lu\">dpo@cnpd.lu</a>."
+#: theme/templates/home/privacy_policy.html:276
 msgid ""
 "With regard to the APD, data subjects may exercise their rights by "
 "contacting the APD's data protection officer: <a href=\"mailto:dpo@apd-"
 "gba.be\">dpo@apd-gba.be</a>."
 msgstr ""
 
-#: theme/templates/home/privacy_policy.html:280
+#: theme/templates/home/privacy_policy.html:284
 msgid "Complaints"
 msgstr "Klachten"
 
-#: theme/templates/home/privacy_policy.html:283
-#| msgid ""
-#| "Individuals who believe that the processing of data via SERIMA "
-#| "constitutes a violation of the GDPR may lodge a complaint with the CNPD "
-#| "using the <a href=\"https://cnpd.public.lu/fr/particuliers/faire-valoir/"
-#| "formulaire-plainte.html\" target=\"_blank\" rel=\"noopener "
-#| "noreferrer\">form available on its website</a>."
+#: theme/templates/home/privacy_policy.html:287
 msgid ""
 "Individuals who believe that the processing of data via SERIMA constitutes a "
 "violation of the GDPR may lodge a complaint with the APD using the <a "
@@ -2084,7 +2040,7 @@ msgstr "Een incident melden"
 #: theme/templates/modals/create_report_project.html:80
 #: theme/templates/modals/export_incidents.html:54
 #: theme/templates/modals/export_security_objectives.html:40
-#: theme/templates/security_objectives/base.html:40
+#: theme/templates/security_objectives/base.html:34
 msgid "Export"
 msgstr "Exporteren"
 
@@ -2164,7 +2120,7 @@ msgstr "Aanmaakdatum"
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:17
 #: theme/templates/modals/so_dashboard_hide_columns.html:17
 #: theme/templates/report/security_objectives/cover.html:53
-#: theme/templates/security_objectives/declaration.html:40
+#: theme/templates/security_objectives/declaration.html:29
 #: theme/templates/security_objectives/so_dashboard_base.html:102
 msgid "Last update"
 msgstr "Laatste update"
@@ -2184,7 +2140,7 @@ msgstr "Aanspreekpunten"
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:30
 #: theme/templates/report/incidents/cover.html:19
 #: theme/templates/report/incidents/details.html:11
-#: theme/templates/security_objectives/declaration.html:62
+#: theme/templates/security_objectives/declaration.html:51
 msgid "Reference"
 msgstr "Referentie"
 
@@ -2192,7 +2148,7 @@ msgstr "Referentie"
 #: theme/templates/modals/so_dashboard_hide_columns.html:22
 #: theme/templates/parts/api_keys_table.html:17
 #: theme/templates/reporting/project_dashboard.html:98
-#: theme/templates/security_objectives/declaration.html:67
+#: theme/templates/security_objectives/declaration.html:56
 #: theme/templates/security_objectives/so_dashboard_base.html:144
 msgid "Company"
 msgstr "Onderneming"
@@ -2218,8 +2174,8 @@ msgid "Next"
 msgstr "Volgend"
 
 #: theme/templates/incidents/declaration.html:337
-#: theme/templates/security_objectives/declaration.html:522
-#: theme/templates/security_objectives/declaration.html:592
+#: theme/templates/security_objectives/declaration.html:511
+#: theme/templates/security_objectives/declaration.html:581
 msgid "View previous version"
 msgstr "Zie vorige versie"
 
@@ -2247,7 +2203,7 @@ msgstr "Filteren op status, sector enz"
 #: theme/templates/reporting/dashboard.html:35
 #: theme/templates/reporting/dashboard.html:322
 #: theme/templates/reporting/project_dashboard.html:65
-#: theme/templates/reporting/project_dashboard.html:355
+#: theme/templates/reporting/project_dashboard.html:348
 #: theme/templates/security_objectives/so_dashboard_base.html:37
 #: theme/templates/security_objectives/so_dashboard_base.html:431
 msgid "Filter"
@@ -2265,13 +2221,13 @@ msgstr "Actief"
 #: theme/templates/incidents/incidents_base.html:63
 #: theme/templates/reporting/dashboard.html:54
 #: theme/templates/reporting/project_dashboard.html:84
-#: theme/templates/security_objectives/declaration.html:330
+#: theme/templates/security_objectives/declaration.html:319
 #: theme/templates/security_objectives/so_dashboard_base.html:60
 msgid "Icon Guide"
 msgstr "Pictogramgids"
 
 #: theme/templates/incidents/incidents_base.html:76
-#: theme/templates/security_objectives/declaration.html:343
+#: theme/templates/security_objectives/declaration.html:332
 #: theme/templates/security_objectives/so_dashboard_base.html:74
 msgid "Legend"
 msgstr "Legenda"
@@ -2293,13 +2249,13 @@ msgid "Closed"
 msgstr "Afgesloten"
 
 #: theme/templates/incidents/incidents_base.html:96
-#: theme/templates/operator/so_dashboard.html:150
+#: theme/templates/operator/so_dashboard.html:161
 msgid "Unsubmitted"
 msgstr "Niet ingediend"
 
 #: theme/templates/incidents/incidents_base.html:100
-#: theme/templates/operator/so_dashboard.html:138
-#: theme/templates/regulator/so_dashboard.html:128
+#: theme/templates/operator/so_dashboard.html:149
+#: theme/templates/regulator/so_dashboard.html:132
 msgid "Under review"
 msgstr "Wordt onderzocht"
 
@@ -2312,15 +2268,15 @@ msgid "Late submission"
 msgstr "Te late indiening"
 
 #: theme/templates/incidents/incidents_base.html:112
-#: theme/templates/operator/so_dashboard.html:144
-#: theme/templates/regulator/so_dashboard.html:134
-#: theme/templates/security_objectives/declaration.html:381
+#: theme/templates/operator/so_dashboard.html:155
+#: theme/templates/regulator/so_dashboard.html:138
+#: theme/templates/security_objectives/declaration.html:370
 msgid "Revision required"
 msgstr "Revisie vereist"
 
 #: theme/templates/incidents/incidents_base.html:116
-#: theme/templates/operator/so_dashboard.html:132
-#: theme/templates/regulator/so_dashboard.html:116
+#: theme/templates/operator/so_dashboard.html:143
+#: theme/templates/regulator/so_dashboard.html:120
 msgid "Passed"
 msgstr "Geslaagd"
 
@@ -2508,7 +2464,7 @@ msgstr "Nog geen incidentrapporten ingediend."
 #: theme/templates/incidents/incidents_base.html:734
 #: theme/templates/reporting/add_recommendations.html:80
 #: theme/templates/reporting/dashboard.html:344
-#: theme/templates/reporting/project_dashboard.html:374
+#: theme/templates/reporting/project_dashboard.html:367
 #: theme/templates/security_objectives/so_dashboard_base.html:456
 msgid "Reset"
 msgstr "Resetten"
@@ -2516,7 +2472,7 @@ msgstr "Resetten"
 #: theme/templates/incidents/incidents_base.html:737
 #: theme/templates/reporting/add_recommendations.html:83
 #: theme/templates/reporting/dashboard.html:347
-#: theme/templates/reporting/project_dashboard.html:377
+#: theme/templates/reporting/project_dashboard.html:370
 #: theme/templates/security_objectives/so_dashboard_base.html:459
 msgid "Search"
 msgstr "Zoeken"
@@ -2662,8 +2618,8 @@ msgstr "Geselecteerde beveiligingsdoelstellingenverklaring kopiëren naar"
 
 #: theme/templates/modals/copy_so_declaration.html:34
 #: theme/templates/modals/create_report_project.html:98
-#: theme/templates/operator/so_dashboard.html:98
-#: theme/templates/operator/so_dashboard.html:170
+#: theme/templates/operator/so_dashboard.html:108
+#: theme/templates/operator/so_dashboard.html:181
 #: theme/templates/reporting/dashboard.html:269
 msgid "Duplicate"
 msgstr "Kopiëren"
@@ -2716,12 +2672,12 @@ msgid "Duplicate project"
 msgstr "Project kopiëren"
 
 #: theme/templates/modals/create_report_project.html:14
-#: theme/templates/reporting/project_dashboard.html:327
+#: theme/templates/reporting/project_dashboard.html:320
 msgid "Edit project"
 msgstr "Project bewerken"
 
 #: theme/templates/modals/create_report_project.html:16
-#: theme/templates/reporting/base.html:34
+#: theme/templates/reporting/base.html:28
 msgid "New project"
 msgstr "Nieuw project"
 
@@ -2745,13 +2701,13 @@ msgstr "Weet u zeker dat u het incident wilt verwijderen?"
 #: theme/templates/modals/delete_incident.html:29
 #: theme/templates/modals/delete_report_project.html:27
 #: theme/templates/modals/delete_report_recommendation.html:28
-#: theme/templates/modals/delete_so_declaration.html:27
+#: theme/templates/modals/delete_so_declaration.html:41
 #: theme/templates/operator/incidents.html:117
 #: theme/templates/operator/incidents.html:120
-#: theme/templates/operator/so_dashboard.html:121
-#: theme/templates/operator/so_dashboard.html:176
-#: theme/templates/regulator/so_dashboard.html:105
-#: theme/templates/regulator/so_dashboard.html:160
+#: theme/templates/operator/so_dashboard.html:132
+#: theme/templates/operator/so_dashboard.html:187
+#: theme/templates/regulator/so_dashboard.html:108
+#: theme/templates/regulator/so_dashboard.html:164
 #: theme/templates/reporting/dashboard.html:290
 #: theme/templates/reporting/recommendations.html:78
 msgid "Delete"
@@ -2778,6 +2734,31 @@ msgid "Confirm Deletion of Security Objectives Statement"
 msgstr "Verwijdering beveiligingsdoelstellingenverklaring bevestigen"
 
 #: theme/templates/modals/delete_so_declaration.html:19
+msgid ""
+"Only the latest version of this declaration will be deleted. The previous "
+"version will become the current one again and will be listed instead."
+msgstr ""
+
+#: theme/templates/modals/delete_so_declaration.html:22
+msgid ""
+"This declaration has no other version: it will be deleted permanently, for "
+"the operator and the regulator."
+msgstr ""
+
+#: theme/templates/modals/delete_so_declaration.html:25
+msgid ""
+"This is the only submitted version of this declaration: it will no longer be "
+"listed until the operator submits their update."
+msgstr ""
+
+#: theme/templates/modals/delete_so_declaration.html:30
+msgid ""
+"The operator is preparing an update of this declaration, based on this "
+"version. Their update will be kept, with the answers of the deleted version, "
+"and they can still submit it."
+msgstr ""
+
+#: theme/templates/modals/delete_so_declaration.html:33
 msgid "Are you sure you want to delete the security objectives statement?"
 msgstr ""
 "Weet u zeker dat u de beveiligingsdoelstellingenverklaring wilt verwijderen?"
@@ -2789,16 +2770,6 @@ msgstr "Incidenten exporteren"
 #: theme/templates/modals/export_security_objectives.html:12
 msgid "Export security objectives"
 msgstr "Beveiligingsdoelstellingen exporteren"
-
-#: theme/templates/modals/import_so_declaration.html:11
-msgid "Import Security Objectives Statement"
-msgstr "Beveiligingsdoelstellingenverklaring importeren"
-
-#: theme/templates/modals/import_so_declaration.html:39
-#: theme/templates/modals/risk_analysis_import.html:38
-#: theme/templates/security_objectives/base.html:33
-msgid "Import"
-msgstr "Importeren"
 
 #: theme/templates/modals/incidents_dashboard_hide_columns.html:6
 #: theme/templates/modals/reporting_dashboard_hide_columns.html:6
@@ -2846,16 +2817,16 @@ msgstr "Basisjaar"
 #: theme/templates/operator/incidents.html:61
 #: theme/templates/operator/incidents.html:64
 #: theme/templates/operator/incidents.html:70
-#: theme/templates/operator/so_dashboard.html:78
+#: theme/templates/operator/so_dashboard.html:88
 #: theme/templates/regulator/so_dashboard.html:68
 #: theme/templates/regulator/so_dashboard.html:79
-#: theme/templates/security_objectives/declaration.html:130
+#: theme/templates/security_objectives/declaration.html:119
 msgid "Review comment"
 msgstr "Opmerking bekijken"
 
 #: theme/templates/modals/review_comment_so_declaration.html:8
 #: theme/templates/modals/workflow_comment.html:14
-#: theme/templates/operator/so_dashboard.html:65
+#: theme/templates/operator/so_dashboard.html:75
 #: theme/templates/regulator/so_dashboard.html:56
 msgid "Review"
 msgstr "Beoordeling"
@@ -2882,15 +2853,19 @@ msgstr ""
 msgid "Import risk analysis"
 msgstr "Risicoanalyse importeren"
 
+#: theme/templates/modals/risk_analysis_import.html:38
+msgid "Import"
+msgstr "Importeren"
+
 #: theme/templates/modals/so_contacts.html:8
-#: theme/templates/security_objectives/declaration.html:58
+#: theme/templates/security_objectives/declaration.html:47
 msgid "Profile"
 msgstr "Profiel"
 
 #: theme/templates/modals/so_dashboard_hide_columns.html:18
 #: theme/templates/modals/so_versions.html:21
 #: theme/templates/report/security_objectives/cover.html:59
-#: theme/templates/security_objectives/declaration.html:32
+#: theme/templates/security_objectives/declaration.html:21
 #: theme/templates/security_objectives/so_dashboard_base.html:110
 msgid "Submission date"
 msgstr "Verzenddatum"
@@ -2903,7 +2878,7 @@ msgstr "Identificatiecode"
 
 #: theme/templates/modals/so_dashboard_hide_columns.html:20
 #: theme/templates/report/security_objectives/cover.html:35
-#: theme/templates/security_objectives/declaration.html:72
+#: theme/templates/security_objectives/declaration.html:61
 #: theme/templates/security_objectives/so_dashboard_base.html:126
 msgid "Evaluation Framework"
 msgstr "Evaluatiekader"
@@ -2929,6 +2904,7 @@ msgid "What do you want to do ?"
 msgstr "Wat wilt u doen?"
 
 #: theme/templates/modals/update_so_declaration.html:25
+#: theme/templates/operator/so_dashboard.html:64
 msgid "View"
 msgstr "Weergeven"
 
@@ -2945,19 +2921,19 @@ msgstr "nog niet ingediend"
 msgid "Edit"
 msgstr "Bewerken"
 
-#: theme/templates/operator/so_dashboard.html:107
+#: theme/templates/operator/so_dashboard.html:117
 #: theme/templates/regulator/so_dashboard.html:94
 #: theme/templates/reporting/dashboard.html:248
 msgid "Download"
 msgstr "Downloaden"
 
-#: theme/templates/operator/so_dashboard.html:158
-#: theme/templates/regulator/so_dashboard.html:148
+#: theme/templates/operator/so_dashboard.html:169
+#: theme/templates/regulator/so_dashboard.html:152
 msgid "Versioning"
 msgstr "Versiebeheer"
 
-#: theme/templates/operator/so_dashboard.html:164
-#: theme/templates/regulator/so_dashboard.html:154
+#: theme/templates/operator/so_dashboard.html:175
+#: theme/templates/regulator/so_dashboard.html:158
 msgid "Editing"
 msgstr "Bewerken"
 
@@ -3291,19 +3267,19 @@ msgstr "Selecteren"
 msgid "Email address"
 msgstr "E-mailadres"
 
-#: theme/templates/regulator/so_dashboard.html:122
+#: theme/templates/regulator/so_dashboard.html:126
 msgid "Passed and sent"
 msgstr "Geslaagd en verzonden"
 
-#: theme/templates/regulator/so_dashboard.html:140
+#: theme/templates/regulator/so_dashboard.html:144
 msgid "Revision required and sent"
 msgstr "Revisie vereist en verzonden"
 
 #: theme/templates/report/base/toc.html:3
 #: theme/templates/report/security_objectives/toc.html:3
-#: theme/templates/security_objectives/declaration.html:312
-#: theme/templates/security_objectives/declaration.html:316
-#: theme/templates/security_objectives/declaration.html:619
+#: theme/templates/security_objectives/declaration.html:301
+#: theme/templates/security_objectives/declaration.html:305
+#: theme/templates/security_objectives/declaration.html:608
 msgid "Table of contents"
 msgstr "Beknopt overzicht"
 
@@ -3395,28 +3371,28 @@ msgid "Review status"
 msgstr "Status controle"
 
 #: theme/templates/report/security_objectives/declaration.html:19
-#: theme/templates/security_objectives/declaration.html:426
+#: theme/templates/security_objectives/declaration.html:415
 #, python-format
 msgid "Objective %(position)s of %(total)s in this domain"
 msgstr "Doelstelling %(position)s van %(total)s in dit domein"
 
 #: theme/templates/report/security_objectives/declaration.html:44
-#: theme/templates/security_objectives/declaration.html:365
+#: theme/templates/security_objectives/declaration.html:354
 msgid "Not reviewed"
 msgstr "Niet gecontroleerd"
 
 #: theme/templates/report/security_objectives/declaration.html:68
-#: theme/templates/security_objectives/declaration.html:462
+#: theme/templates/security_objectives/declaration.html:451
 msgid "Table of"
 msgstr "Tabel van"
 
 #: theme/templates/report/security_objectives/declaration.html:159
-#: theme/templates/security_objectives/declaration.html:573
+#: theme/templates/security_objectives/declaration.html:562
 msgid "No security measures data available."
 msgstr "Geen gegevens over beveiligingsmaatregelen beschikbaar."
 
 #: theme/templates/report/security_objectives/declaration.html:184
-#: theme/templates/security_objectives/declaration.html:604
+#: theme/templates/security_objectives/declaration.html:593
 msgid "No security objectives data available."
 msgstr "Geen gegevens over beveiligingsdoelstellingen beschikbaar."
 
@@ -3445,10 +3421,6 @@ msgstr "Tabel aanbevelingen"
 #: theme/templates/security_objectives/so_dashboard_base.html:21
 msgid "Dashboard"
 msgstr "Dashboard"
-
-#: theme/templates/reporting/base.html:28
-msgid "Import security objectives"
-msgstr "Beveiligingsdoelstellingen importeren"
 
 #: theme/templates/reporting/dashboard.html:34
 #: theme/templates/reporting/project_dashboard.html:64
@@ -3480,19 +3452,19 @@ msgstr "Statistieken"
 msgid "Governance report"
 msgstr "Governancerapport"
 
-#: theme/templates/reporting/project_dashboard.html:257
-#: theme/templates/reporting/project_dashboard.html:285
-#: theme/templates/reporting/project_dashboard.html:305
+#: theme/templates/reporting/project_dashboard.html:250
+#: theme/templates/reporting/project_dashboard.html:278
+#: theme/templates/reporting/project_dashboard.html:298
 msgid "Deselect all"
 msgstr "Alles deselecteren"
 
-#: theme/templates/reporting/project_dashboard.html:259
-#: theme/templates/reporting/project_dashboard.html:287
-#: theme/templates/reporting/project_dashboard.html:307
+#: theme/templates/reporting/project_dashboard.html:252
+#: theme/templates/reporting/project_dashboard.html:280
+#: theme/templates/reporting/project_dashboard.html:300
 msgid "Select all"
 msgstr "Alles selecteren"
 
-#: theme/templates/reporting/project_dashboard.html:340
+#: theme/templates/reporting/project_dashboard.html:333
 msgid "Generate report(s)"
 msgstr "Rapport(en) aanmaken"
 
@@ -3512,78 +3484,65 @@ msgstr "Volgorde"
 msgid "Copy from last year"
 msgstr "Kopiëren van vorig jaar"
 
-#: theme/templates/security_objectives/base.html:48
+#: theme/templates/security_objectives/base.html:42
 msgid "New assessment"
 msgstr "Nieuwe beoordeling"
 
-#: theme/templates/security_objectives/declaration.html:21
-#, python-format
-msgid ""
-"The operator submitted a newer version of this declaration on "
-"%(submit_date)s. This version can no longer be reviewed."
-msgstr ""
-"De operator heeft op %(submit_date)s een nieuwere versie van deze verklaring "
-"ingediend. Deze versie kan niet meer worden beoordeeld."
-
-#: theme/templates/security_objectives/declaration.html:23
-msgid "Open the newer version"
-msgstr "Open de nieuwere versie"
-
-#: theme/templates/security_objectives/declaration.html:242
+#: theme/templates/security_objectives/declaration.html:231
 msgid "Security objectives"
 msgstr "Beveiligingsdoelstellingen"
 
-#: theme/templates/security_objectives/declaration.html:251
+#: theme/templates/security_objectives/declaration.html:240
 #, python-format
 msgid "%(total)s Objective · %(first)s to %(last)s"
 msgid_plural "%(total)s Objectives · %(first)s to %(last)s"
 msgstr[0] ""
 msgstr[1] ""
 
-#: theme/templates/security_objectives/declaration.html:268
+#: theme/templates/security_objectives/declaration.html:257
 msgid "Previous objectives"
 msgstr "Vorige doelstellingen"
 
-#: theme/templates/security_objectives/declaration.html:276
+#: theme/templates/security_objectives/declaration.html:265
 msgid "Next objectives"
 msgstr "Volgende doelstellingen"
 
-#: theme/templates/security_objectives/declaration.html:351
+#: theme/templates/security_objectives/declaration.html:340
 msgid "Not filled"
 msgstr "Niet ingevuld"
 
-#: theme/templates/security_objectives/declaration.html:358
+#: theme/templates/security_objectives/declaration.html:347
 msgid "Partially filled"
 msgstr "Gedeeltelijk ingevuld"
 
-#: theme/templates/security_objectives/declaration.html:372
+#: theme/templates/security_objectives/declaration.html:361
 msgid "Fully filled"
 msgstr "Volledig ingevuld"
 
-#: theme/templates/security_objectives/declaration.html:374
+#: theme/templates/security_objectives/declaration.html:363
 msgid "Review passed"
 msgstr "Na onderzoek aanvaard"
 
-#: theme/templates/security_objectives/declaration.html:623
+#: theme/templates/security_objectives/declaration.html:612
 #, python-format
 msgid "%(counter)s objective"
 msgid_plural "%(counter)s objectives"
 msgstr[0] "%(counter)s doelstelling"
 msgstr[1] "%(counter)s doelstellingen"
 
-#: theme/templates/security_objectives/declaration.html:624
+#: theme/templates/security_objectives/declaration.html:613
 #, python-format
 msgid "%(counter)s domain"
 msgid_plural "%(counter)s domains"
 msgstr[0] "%(counter)s domein"
 msgstr[1] "%(counter)s domeinen"
 
-#: theme/templates/security_objectives/declaration.html:641
-#: theme/templates/security_objectives/declaration.html:643
+#: theme/templates/security_objectives/declaration.html:630
+#: theme/templates/security_objectives/declaration.html:632
 msgid "Expand all"
 msgstr "Alles uitvouwen"
 
-#: theme/templates/security_objectives/declaration.html:642
+#: theme/templates/security_objectives/declaration.html:631
 msgid "Collapse all"
 msgstr "Alles samenvouwen"
 
